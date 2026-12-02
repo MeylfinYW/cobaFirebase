@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1075693947539",
+    "project_id": "myfirstfirebase-d515e",
+    "storage_bucket": "myfirstfirebase-d515e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1075693947539:android:557d03f0b3aef684f75b66",
+        "android_client_info": {
+          "package_name": "com.example.cobafirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYZWH2EYbfS3L7NZdVpnhHxqdKxvb-NCg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
